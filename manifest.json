@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Save Image As Type",
+  "version": "1.0.0",
+  "description": "Right-click any image to save it as PNG, WEBP, or JPEG with instant format conversion",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
